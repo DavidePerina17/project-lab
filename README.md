@@ -36,3 +36,7 @@ Each project directory contains a `PROJECT_PLAYBOOK.md` organized around system 
 ## Languages
 
 This overview and the roadmap are in English. The detailed technical playbooks are currently in Italian. Implementation languages and tools are selected per project and documented in each playbook.
+
+## License
+
+Released under the [MIT License](LICENSE).
